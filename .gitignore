@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.log
+backend/data/*.csv
+!backend/data/*.template.csv
+backend/data/*.json
+.DS_Store
+Thumbs.db
+PROJECT_SOURCE_CODE.md
